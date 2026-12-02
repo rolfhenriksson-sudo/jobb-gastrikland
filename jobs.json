@@ -1,6 +1,114 @@
 {
- "senast_uppdaterad": "2026-12-01",
+ "senast_uppdaterad": "2026-12-02",
  "jobb": [
+  {
+   "id": "31805934",
+   "rubrik": "Terminalarbetare spontanansökan",
+   "arbetsgivare": "OnePartnerGroup Södra Norrland AB",
+   "ort": "Gävle",
+   "kategori": "Lager/logistik",
+   "beskrivning": "OnePartnerGroup söker terminal- och lagerarbetare till uppdrag hos bland andra DHL Express i Gävle (spontanansökan). Arbetet kan omfatta plock och pack, sortering av paket, containerlossning, körning av A-truckar, hantering av scanner samt varumottagning. Anställning som konsult, tidsbegränsat 11 dagar upp till tre månader, omfattning efter behov. Löpande urval.",
+   "krav": "Noggrann även i högt tempo, svenska i tal och skrift, samt god fysisk förmåga och vana att gå och stå under längre perioder. Engelska är meriterande.",
+   "sista_dag": "2027-01-01",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31805934",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "31805912",
+   "rubrik": "Parkskötare",
+   "arbetsgivare": "Sandvikens kommun",
+   "ort": "Sandviken",
+   "kategori": "Fastighet/vaktmästare",
+   "beskrivning": "Sandvikens kommun söker tre parkskötare till Tekniska kontoret. Du sköter parker och grönområden med gräsklippning, trimning, plantering, ogräsrensning och beskärning, samt underhåller gator, gång- och cykelvägar och andra offentliga ytor. Vintertid ingår snöröjning, halkbekämpning och beredskap. Tillsvidare på heltid, tillträde 1 februari 2027 eller enligt överenskommelse.",
+   "krav": "B-körkort för manuell bil, tidigare erfarenhet och kunskap av park-, anläggnings- eller grönyteskötsel, samt gymnasial utbildning. Erfarenhet av park- och vinterväglagsmaskiner, yrkesbevis för hjullastare samt utbildning i Arbete på väg och Heta arbeten är meriterande.",
+   "sista_dag": "2027-01-06",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31805912",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "31804960",
+   "rubrik": "VVS-montör till Hoforshus AB",
+   "arbetsgivare": "Hoforshus AB",
+   "ort": "Hofors",
+   "kategori": "Bygg/snickeri",
+   "beskrivning": "Hoforshus söker en erfaren VVS-montör till teamet i Hofors. Bolaget äger omkring 1 000 bostäder i Hofors och Torsåker och sköter även kommunala, industriella och kommersiella fastigheter. Du arbetar med service, underhåll och reparation av VVS-system, tillsyn av värmesystem, badrumsrenoveringar, akuta fel och kontakt med hyresgäster. Schemalagd beredskap ingår. Tillsvidare, anställning direkt hos Hoforshus. Löpande urval.",
+   "krav": "Flera års erfarenhet inom VVS och trygghet i yrkesrollen. VVS-utbildning ses gärna. Kunskaper inom el, ventilation eller brandlarm är meriterande. B-körkort.",
+   "sista_dag": "2026-12-31",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31804960",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "31804172",
+   "rubrik": "Tandsköterska",
+   "arbetsgivare": "Praktikertjänst Aktiebolag",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Gävle Implantatklinik (Praktikertjänst) i centrala Gävle söker en tandsköterska. Du assisterar i behandlingen, sköter sterilen och receptionen, och kan även arbeta med delegerade uppgifter inom bland annat bastandvård, kirurgi, implantat och estetisk tandvård. Tillsvidare på heltid, omfattning kan anpassas. Löpande urval.",
+   "krav": "Utbildad tandsköterska, obehindrad svenska i tal och skrift samt datorvana.",
+   "sista_dag": "2027-05-31",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31804172",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "31803578",
+   "rubrik": "Fastighetstekniker / Fastighetsskötare till vår kund",
+   "arbetsgivare": "Nordic Bemanning & Rekrytering AB",
+   "ort": "Gävle",
+   "kategori": "Fastighet/vaktmästare",
+   "beskrivning": "Nordic Bemanning & Rekrytering söker en fastighetstekniker till en kund i Gävle. Du ansvarar för daglig drift och skötsel av kommersiella fastigheter och bostäder, med tillsyn, felsökning, enklare reparationer, felanmälningar och kontakt med hyresgäster. I rollen ingår också kontroll av brandlarm, sprinkler och ventilation samt samordning av entreprenörer. Anställning hos kunden, med målsättning tillsvidare efter prövotid. Löpande urval.",
+   "krav": "Minst 3 års erfarenhet av fastighetsdrift eller fastighetsskötsel, B-körkort för manuell växellåda, goda kunskaper i svenska i tal och skrift, grundläggande kunskaper inom fastighetsteknik, VVS, ventilation, el och brand- och säkerhetssystem samt god datorvana.",
+   "sista_dag": "2026-12-20",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31803578",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "31802921",
+   "rubrik": "Frisör sökes",
+   "arbetsgivare": "Studio 19",
+   "ort": "Hofors",
+   "kategori": "Övrigt",
+   "beskrivning": "Hårstudio 19 i Hofors söker en frisör till teamet. Tjänsten är tillsvidare på heltid, med särskilt fokus på herrklippning.",
+   "krav": "Erfarenhet av att klippa herrar, noggrann och serviceinriktad, samt kan prata och förstå svenska.",
+   "sista_dag": "2027-04-30",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31802921",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "31802401",
+   "rubrik": "Vikarierande elevresurs till grundskolan i Ockelbo Kommun",
+   "arbetsgivare": "Ockelbo kommun",
+   "ort": "Ockelbo",
+   "kategori": "Övrigt",
+   "beskrivning": "Ockelbo kommun söker en vikarierande elevresurs till en elev i årskurs 9 på Perslundaskolan. Eleven har en funktionsnedsättning och är rullstolsburen; du stöttar med skolarbetet under hela skoldagen och hjälper till med förflyttningar och lyft med hjälpmedel. Vikariat på heltid 8 januari–26 mars 2027.",
+   "krav": "Gymnasial examen, gärna med inriktning mot pedagogik eller vård och omsorg, erfarenhet av arbete med barn och ungdomar samt av personer med funktionsnedsättning, god fysisk förmåga och goda kunskaper i svenska. Utdrag ur belastningsregistret krävs.",
+   "sista_dag": "2026-12-15",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31802401",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "31802399",
+   "rubrik": "Administratör till Journalarkiv",
+   "arbetsgivare": "Region Gävleborg",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Region Gävleborg söker en administratör till journalskanningen i Gävle, ett litet team som digitaliserar pappersjournaler och hanterar journalförfrågningar. Du skannar journalhandlingar, tar emot förfrågningar via telefon och e-post, hämtar handlingar från arkiv och sköter post. Tillsvidare på heltid.",
+   "krav": "Slutförd gymnasieutbildning, erfarenhet av administrativt arbete, god systemvana samt goda kunskaper i svenska i tal och skrift. Erfarenhet av dokumenthantering, arkiv, journalskanning eller arbete inom hälso- och sjukvård är meriterande.",
+   "sista_dag": "2026-12-14",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31802399",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "31799644",
+   "rubrik": "Redo för nästa steg i karriären? Vi söker utesäljare garantilön+provision!",
+   "arbetsgivare": "AquaClean Tech Sverige AB",
+   "ort": "Hofors",
+   "kategori": "Övrigt",
+   "beskrivning": "AquaClean Tech söker utesäljare för direktförsäljning på förbokade kundbesök. Du utgår från hemmet och arbetar i ett område du själv väljer. Grundlön 27 450 kr plus provision, tillsvidare på heltid.",
+   "krav": "B-körkort, tillgång till bil att använda i arbetet samt flytande svenska i tal och skrift.",
+   "sista_dag": "2026-12-14",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31799644",
+   "first_seen": "2026-12-02"
+  },
   {
    "id": "31802031",
    "rubrik": "Bar- och serveringspersonal sökes till Pizzeria Verona  80 %",
@@ -1010,18 +1118,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "31759751",
-   "rubrik": "Ekonomikonsult till Gävle",
-   "arbetsgivare": "Jurek Recruitment & Consulting AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Jurek söker en ekonomikonsult för ett uppdrag på cirka sex månader hos en offentlig kund i Gävle, heltid och 100 procent på plats. Du arbetar huvudsakligen med leverantörsreskontra och stöttar i löpande redovisning och bokslut. Start omgående eller enligt överenskommelse. Samma typ av uppdrag hos Gavlegårdarna utannonseras även av flera andra bemanningsföretag.",
-   "krav": "Minst 3–5 års erfarenhet av leverantörsreskontra, erfarenhet av löpande redovisning, elektronisk fakturahantering och god systemvana. Självgående och trygg med att ta helhetsansvar.",
-   "sista_dag": "2026-12-01",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31759751",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "31759191",
    "rubrik": "CNC-operatör",
    "arbetsgivare": "Sandvik Aktiebolag",
@@ -1775,18 +1871,6 @@
    "krav": "Noggrann, van vid fysiskt arbete, god samarbetsförmåga, svenska eller engelska och grundläggande datorvana. Lagererfarenhet meriterande men inget krav.",
    "sista_dag": "2026-12-06",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31688132",
-   "first_seen": "2026-11-05"
-  },
-  {
-   "id": "31687875",
-   "rubrik": "Personlig assistent",
-   "arbetsgivare": "Ockelbos Personligaste Assistans AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Timvikarie som personlig assistent hos kund i Gävle (Hattmakargatan). Hjälper till med vardagsrutiner, personlig omvårdnad, aktiviteter och förflyttningar. Start som timvikarie med chans till fast schemarad på deltid.",
-   "krav": "Minst 18 år, god svenska, lyhörd och ansvarsfull. Erfarenhet av vård/omsorg meriterande men inget krav. ID-handling, personbevis och registerutdrag krävs vid anställning.",
-   "sista_dag": "2026-12-01",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31687875",
    "first_seen": "2026-11-05"
   },
   {
