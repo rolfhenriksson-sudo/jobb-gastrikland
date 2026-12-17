@@ -1,6 +1,102 @@
 {
- "senast_uppdaterad": "2026-12-16",
+ "senast_uppdaterad": "2026-12-17",
  "jobb": [
+  {
+   "id": "31866926",
+   "rubrik": "Har du elbakgrund och vill utvecklas inom fastighetsautomation?",
+   "arbetsgivare": "Professionals Nord Norra Norrland AB (för Granitor)",
+   "ort": "Gävle",
+   "kategori": "Fastighet/vaktmästare",
+   "beskrivning": "Granitor söker en tekniker inom fastighetsautomation i Gävle som arbetar med styrning av värme, ventilation och kyla. Arbetet omfattar att konstruera och programmera styrsystem (PLC, HMI), driftsätta och felsöka automationslösningar samt dokumentera. Heltid.",
+   "krav": "Utbildning och erfarenhet inom till exempel el, installation, service eller automation, intresse för programmering och styrsystem, obehindrad svenska och B-körkort.",
+   "sista_dag": "2027-01-16",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31866926",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "31866440",
+   "rubrik": "Servicetekniker inom brandtekniska lösningar till Gävle!",
+   "arbetsgivare": "Securitas Technology Sverige AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Securitas Technology söker en servicetekniker i Gävle som arbetar med service, underhåll och felsökning av brandtekniska säkerhetsanläggningar hos kunder, med resor i regionen. Heltid.",
+   "krav": "Erfarenhet som elektriker, installatör eller säkerhetstekniker, utbildning på gymnasie- eller YH-nivå gärna inom el eller teknik, mycket god svenska och engelska samt B-körkort. Kräver svenskt medborgarskap och godkänd säkerhetsprövning.",
+   "sista_dag": "2027-01-15",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31866440",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "31866399",
+   "rubrik": "Industriarbetare till kund i Gävle/Sandviken",
+   "arbetsgivare": "Manpower AB",
+   "ort": "Gävle/Sandviken",
+   "kategori": "Industri",
+   "beskrivning": "Manpower söker industriarbetare för konsultuppdrag hos kunder inom tillverkande industri i Sandviken och Gävle. Arbetet kan innebära produktion och tillverkning, maskinövervakning, CNC-bearbetning samt truckkörning och materialhantering. Olika skiftformer kan förekomma, från dagtid till 5-skift.",
+   "krav": "Flytande svenska och gärna B-körkort och tillgång till bil. Meriterande: erfarenhet från industri eller produktion, produktionsteknisk utbildning, CNC, svets samt truck- och traverskort.",
+   "sista_dag": "2027-01-06",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31866399",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "31864699",
+   "rubrik": "OFP-Tekniker sökes till Ovako i Hofors",
+   "arbetsgivare": "Ovako AB",
+   "ort": "Hofors",
+   "kategori": "Industri",
+   "beskrivning": "Ovako söker en OFP-tekniker till Rör Teknik i Hofors som arbetar med oförstörande provning för att upptäcka dolda defekter i rör. Arbetet innebär att ställa in provningsutrustning, kalibrera och rapportera samt utfärda godkännanden eller avvikelserapporter. Heltid.",
+   "krav": "Teknisk utbildning eller motsvarande praktisk erfarenhet från industri. Gärna erfarenhet av oförstörande provning (ultraljud eller virvelström) och förmåga att läsa ritningar. Svenska och engelska. OFP-certifiering är meriterande.",
+   "sista_dag": "2027-01-17",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31864699",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "31864245",
+   "rubrik": "Huvudplanerare till industrin",
+   "arbetsgivare": "Konsultia AB",
+   "ort": "Sandviken",
+   "kategori": "Industri",
+   "beskrivning": "Konsultia söker en huvudplanerare som konsult hos en industrikund i Sandviken. Rollen innebär att planera och optimera produktionsflöden, följa upp produktionsplaner, hantera leveranstidsförfrågningar och säkra materialförsörjningen, i samarbete med produktion, logistik och inköp.",
+   "krav": "Erfarenhet av produktionsplanering eller materialplanering, gärna inom tillverkande industri, samt god systemvana. Eftergymnasial utbildning inom logistik eller produktionsteknik är meriterande.",
+   "sista_dag": "2027-01-15",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31864245",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "31863947",
+   "rubrik": "Timvikarie förskolan i Ockelbo Kommun",
+   "arbetsgivare": "Ockelbo kommun",
+   "ort": "Ockelbo",
+   "kategori": "Övrigt",
+   "beskrivning": "Ockelbo kommun söker timvikarier till förskolan som med kort varsel ersätter ordinarie personal. Arbetet är pedagogiskt arbete med barn 1–5 år, och arbetsplats och arbetstider kan variera mellan kommunens fem förskolor. Deltid, tidsbegränsad anställning.",
+   "krav": "Gärna utbildning inom pedagogik eller tidigare erfarenhet av arbete med barn. God svenska i tal och skrift. Körkort är meriterande. Utdrag ur belastningsregistret krävs.",
+   "sista_dag": "2027-01-21",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31863947",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "31863333",
+   "rubrik": "Vikariat – 100 % Ekonomiadministratör",
+   "arbetsgivare": "Nordic Lift Tech AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Nordic Lift Tech, som servar hissar, portar och rulltrappor, söker en vikarierande ekonomiadministratör på heltid i ett år från början av 2027. Arbetet omfattar fakturering, uppföljning av kundfakturor, administration av serviceavtal, statistik och rapporter samt att svara i växeln.",
+   "krav": "Serviceinriktad, noggrann och självständig. Erfarenhet av ekonomiadministration och affärssystem är meriterande. Inget formellt utbildningskrav anges.",
+   "sista_dag": "2027-02-17",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31863333",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "31862154",
+   "rubrik": "Lokalvårdare Gävle",
+   "arbetsgivare": "Northclean Facility Services AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Northclean söker lokalvårdare till flera tjänster i Gävle, både deltid och heltid. Behovsanställning med uppdrag dagtid eller kvällstid, helgarbete kan förekomma. Löpande rekrytering.",
+   "krav": "Städutbildning (SRY, PRYL eller likvärdig) samt INSTA 800, grundläggande svenska och minst 1 års erfarenhet. Belastningsregisterutdrag krävs. B-körkort är meriterande.",
+   "sista_dag": "2027-01-14",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31862154",
+   "first_seen": "2026-12-17"
+  },
   {
    "id": "31861643",
    "rubrik": "Personlig assistent – Gävle",
@@ -1538,18 +1634,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "31794650",
-   "rubrik": "Technician engineer with mecanical skills",
-   "arbetsgivare": "Promoteq i Sandviken AB",
-   "ort": "Sandviken",
-   "kategori": "Industri",
-   "beskrivning": "Promoteq i Sandviken söker en tekniker med mekanisk kompetens för montering, test, felsökning och underhåll av mekaniska och elektroniska system inom säkerhet och försvar. Du dokumenterar arbetet och samarbetar med ingenjörer i ett litet team. Tillsvidare på heltid. Annonsen är skriven på engelska.",
-   "krav": "Teknisk utbildning eller relevant arbetslivserfarenhet inom mekanik, elektronik eller teknik, samt praktisk erfarenhet av verktyg och montering. Goda kunskaper i engelska och ukrainska krävs; svenska är meriterande. B-körkort.",
-   "sista_dag": "2026-12-16",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31794650",
-   "first_seen": "2026-11-30"
-  },
-  {
    "id": "31793144",
    "rubrik": "Tandsköterska till Torggatans Tandvård i Sandviken",
    "arbetsgivare": "Praktikertjänst Aktiebolag",
@@ -2171,30 +2255,6 @@
    "krav": "Undersköterskeutbildning om minst 1 350 poäng. Yrkesbevis från Socialstyrelsen eller intyg om tillsvidareanställning som undersköterska. God svenska i tal och skrift, god datorvana. Körkort B beroende på tjänst. Erfarenhet från äldreomsorg och delegering meriterande. Utdrag ur belastningsregistret krävs.",
    "sista_dag": "2027-05-15",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31736942",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "31736397",
-   "rubrik": "Köksbiträde",
-   "arbetsgivare": "Kungsbergets Fritidsanläggningar Aktiebolag",
-   "ort": "Järbo",
-   "kategori": "Övrigt",
-   "beskrivning": "Säsongsanställning december–april på restaurangen Fröken Filipssons i Kungsberget, Järbo (Sandvikens kommun). Mottagning och uppackning av livsmedel, lättare matförberedelser och disk under lunch- och kvällspass. Kollektivavtal HRF.",
-   "krav": "Behärska svenska i tal och skrift. Körkort och tillgång till bil, kökserfarenhet samt bekvämlighet med engelska meriterande.",
-   "sista_dag": "2026-12-16",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31736397",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "31736320",
-   "rubrik": "Kock",
-   "arbetsgivare": "Kungsbergets Fritidsanläggningar Aktiebolag",
-   "ort": "Järbo",
-   "kategori": "Övrigt",
-   "beskrivning": "Säsongsanställning december–april som kock på Fröken Filipssons i Kungsberget, Järbo. Lunch, buffé och à la carte, både dag- och kvällstid. De söker både en säsongskock med fast schema och någon som kan jobba extra vid behov på helger. Kollektivavtal HRF.",
-   "krav": "Utbildning inom restaurang och erfarenhet som kock. Bekväm med engelska och svenska i tal och skrift. Körkort och tillgång till bil meriterande.",
-   "sista_dag": "2026-12-16",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31736320",
    "first_seen": "2026-11-16"
   },
   {
