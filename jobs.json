@@ -1,6 +1,246 @@
 {
- "senast_uppdaterad": "2026-12-18",
+ "senast_uppdaterad": "2026-12-21",
  "jobb": [
+  {
+   "id": "31884836",
+   "rubrik": "Merchandiser till detaljhandeln i Gävle",
+   "arbetsgivare": "SRB Retail House AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Extrajobb dagtid mån–fre med ombyggnad av butiksinredning (skönhetsavdelningar) enligt ritningar. Fysiskt och omväxlande arbete, kortare uppdrag.",
+   "krav": "B-körkort och tillgång till bil. Erfarenhet från butik/merchandising är meriterande.",
+   "sista_dag": "2027-01-11",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31884836",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31884462",
+   "rubrik": "Bilmekaniker",
+   "arbetsgivare": "Näringen Bilverkstad AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Bilverkstad i Gävle söker bilmekaniker för felsökning och reparationer, med start under en tidsbegränsad period.",
+   "krav": "Praktisk erfarenhet av bilmekanik, kunna arbeta självständigt från start, B-körkort.",
+   "sista_dag": "2027-01-20",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31884462",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31883580",
+   "rubrik": "Utesäljare – Gävle",
+   "arbetsgivare": "Nord Partner Energi Service AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Utesäljare av energieffektiviseringstjänster. Garantilön plus provision och säljutbildning från grunden.",
+   "krav": "Säljerfarenhet meriterande men inget krav; bakgrund från bl.a. bygg ses som positivt.",
+   "sista_dag": "2027-02-21",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31883580",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31883317",
+   "rubrik": "Personliga assistenter, Gävle–Älvkarleby",
+   "arbetsgivare": "JA-assistans AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Personliga assistenter (timmar som kan leda till ordinarie tjänst) åt kund i Gävle–Älvkarlebytrakten.",
+   "krav": "Inga formella krav; B-körkort meriterande.",
+   "sista_dag": "2027-01-20",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31883317",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31883271",
+   "rubrik": "Kranbilsförare (HIAB) till kund i Gävle",
+   "arbetsgivare": "Bolt.Works Sverige AB",
+   "ort": "Gävle",
+   "kategori": "Transport",
+   "beskrivning": "HIAB-förare för lyftarbeten på en stor industriell byggarbetsplats i Gävle: transport- och materiallyft, precisionslyft och montage tillsammans med montörer och lyftledare. Projekt på minst 6 månader, heltid, traktamente.",
+   "krav": "C-körkort och erfarenhet av kranbil/lastbilskran.",
+   "sista_dag": "2027-01-20",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31883271",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31882712",
+   "rubrik": "Besiktningstekniker",
+   "arbetsgivare": "Anticimex AB",
+   "ort": "Gävle",
+   "kategori": "Bygg/snickeri",
+   "beskrivning": "Anticimex söker besiktningstekniker som gör bl.a. överlåtelsebesiktningar av hus och ger råd till kunder vid husköp och husförsäljning. Byggkunskap är en tydlig fördel och du får gedigen intern utbildning i byggteknik och besiktning. Heltid, tillsvidare.",
+   "krav": "B-körkort, god svenska i tal och skrift, van vid digitala verktyg. Erfarenhet från bygg eller fastigheter är ett plus men inget krav.",
+   "sista_dag": "2027-01-10",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31882712",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31882137",
+   "rubrik": "Personlig assistent till ung kvinna norr om Gävle",
+   "arbetsgivare": "Ockelbos Personligaste Assistans AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Personlig assistent till en 23-årig kvinna strax norr om Gävle: stöd i hemmet och vid aktiviteter, omvårdnad och sondmatning. Deltid.",
+   "krav": "Erfarenhet av assistans/omvårdnad är ett plus men inget krav; grundlig introduktion.",
+   "sista_dag": "2027-06-19",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31882137",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31881283",
+   "rubrik": "Personliga assistenter i Gävle",
+   "arbetsgivare": "Ockelbos Personligaste Assistans AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Personliga assistenter till kunder i Gävle. Start som timvikarie med möjlighet till fast deltid.",
+   "krav": "Erfarenhet av vård/assistans meriterande men inget krav.",
+   "sista_dag": "2027-06-19",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31881283",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31881228",
+   "rubrik": "Personliga assistenter i Sandviken",
+   "arbetsgivare": "Ockelbos Personligaste Assistans AB",
+   "ort": "Sandviken",
+   "kategori": "Övrigt",
+   "beskrivning": "Personliga assistenter till kunder i Sandviken. Start som timvikarie med möjlighet till fast deltid. Dag, kväll, natt och helg.",
+   "krav": "Inga utbildningskrav; personlig lämplighet viktigast.",
+   "sista_dag": "2027-06-19",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31881228",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31881010",
+   "rubrik": "Skoladministratör till anpassad grundskola",
+   "arbetsgivare": "Gävle kommun",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Administration och ekonomi på en anpassad grundskola. Deltid, tillsvidare.",
+   "krav": "Gymnasieexamen och erfarenhet av administration och ekonomi i digitala system.",
+   "sista_dag": "2027-01-10",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31881010",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31880647",
+   "rubrik": "Industrimedarbetare för kommande uppdrag",
+   "arbetsgivare": "Clockwork Bemanning & Rekrytering AB",
+   "ort": "Gävle",
+   "kategori": "Industri",
+   "beskrivning": "Bemanningsföretaget Clockwork söker industrimedarbetare till kommande uppdrag hos kunder i Gävle. Vilket uppdrag det blir beror på din erfarenhet och dina intressen. Heltid, 3–6 månader.",
+   "krav": "Praktisk och ansvarstagande. Erfarenhet från industri eller produktion är meriterande men inte avgörande.",
+   "sista_dag": "2027-01-10",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31880647",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31880634",
+   "rubrik": "Fastighetsförvaltare till Sandviken Energi",
+   "arbetsgivare": "Sandvikens kommun",
+   "ort": "Sandviken",
+   "kategori": "Fastighet/vaktmästare",
+   "beskrivning": "Fastighetsförvaltare i Sandviken Energis säkerhetsteam, med ansvar för fastigheter och anläggningar samt lås-, larm- och passersystem, nycklar och passerkort. Heltid, tillsvidare.",
+   "krav": "Eftergymnasial utbildning inom fastighetsförvaltning eller teknik ELLER motsvarande arbetslivserfarenhet. Erfarenhet av fastighets-/teknisk förvaltning och skalskydd. B-körkort.",
+   "sista_dag": "2027-01-10",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31880634",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31880140",
+   "rubrik": "Begravningsrådgivare frilans (Sandviken)",
+   "arbetsgivare": "Fenix Family AB",
+   "ort": "Sandviken",
+   "kategori": "Övrigt",
+   "beskrivning": "Samma frilansupplägg som ovan, för Sandviken.",
+   "krav": "B-körkort. Söker inte heltid.",
+   "sista_dag": "2027-01-20",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31880140",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31880104",
+   "rubrik": "Begravningsrådgivare frilans (Gävle)",
+   "arbetsgivare": "Fenix Family AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Frilansuppdrag som begravningsrådgivare hos Fenix, vid sidan av annat jobb. Certifieringsutbildning erbjuds till självkostnadspris.",
+   "krav": "B-körkort. Söker inte heltid.",
+   "sista_dag": "2027-01-20",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31880104",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31880087",
+   "rubrik": "Kökskollega till Wij Trädgårdskök",
+   "arbetsgivare": "Ukle AB",
+   "ort": "Ockelbo",
+   "kategori": "Övrigt",
+   "beskrivning": "Wij Trädgårdskök i Ockelbo söker en kollega till köket: husmanskost, lunchbuffé och enklare à la carte. Deltid 50 %, tillsvidare, start mars 2027.",
+   "krav": "Erfarenhet av köksarbete, svenska språket.",
+   "sista_dag": "2027-02-26",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31880087",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31879613",
+   "rubrik": "Fordonsmekaniker till Gävle",
+   "arbetsgivare": "Kraftsam Rekrytering & Bemanning AB (för Bilbolaget Lastvagnar)",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Service, felsökning och reparation av tunga fordon hos Bilbolaget Lastvagnar i Gävle. Heltid.",
+   "krav": "Fordonsteknisk utbildning eller motsvarande praktisk erfarenhet, B-körkort. Meriterande: erfarenhet av tunga fordon och C-körkort.",
+   "sista_dag": "2027-01-09",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31879613",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31879175",
+   "rubrik": "Säljare till Gävle",
+   "arbetsgivare": "Verisure Sverige AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Säkerhetssäljare hos Verisure med tjänstebil. Garantilön plus provision (mållön 32 000–40 000 kr/mån enligt annonsen).",
+   "krav": "B-körkort. Säljerfarenhet meriterande men inget krav.",
+   "sista_dag": "2027-01-20",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31879175",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31877765",
+   "rubrik": "Sommarjobba hos Billerud – Gävle 2027",
+   "arbetsgivare": "Billerud",
+   "ort": "Gävle",
+   "kategori": "Industri",
+   "beskrivning": "Billerud söker ca 60 semestervikarier till Gävle bruk sommaren 2027, bl.a. inom processoperatörsarbete. Bra väg in i industrin. Heltid över sommaren.",
+   "krav": "Fyllda 18 år, godkända betyg från slutförd eller pågående gymnasieutbildning (eller relevant högskoleutbildning).",
+   "sista_dag": "2027-02-21",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31877765",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31877762",
+   "rubrik": "Mobilkranförare",
+   "arbetsgivare": "AB Walléns Mobilkranar",
+   "ort": "Gävle",
+   "kategori": "Transport",
+   "beskrivning": "Mobilkranförare sökes till Söderhamn och Gävle. Arbete på andra orter kan förekomma. Heltid, tillsvidare.",
+   "krav": "CE-körkort.",
+   "sista_dag": "2027-02-26",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31877762",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "31875373",
+   "rubrik": "Servicerådgivare – Alsike Maskin",
+   "arbetsgivare": "Alsike Maskin (via Jobbet.se)",
+   "ort": "Valbo, Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Servicerådgivare i verkstaden hos Alsike Maskin i Valbo (husbilar/fritidsfordon) – kundens första kontakt med verkstaden. Heltid, tillsvidare.",
+   "krav": "Erfarenhet av kundservice, gärna inom verkstad, fordon eller maskinhandel. B-körkort.",
+   "sista_dag": "2027-01-17",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31875373",
+   "first_seen": "2026-12-21"
+  },
   {
    "id": "31875362",
    "rubrik": "Besiktningstekniker till Opus Bilprovning Gävle-Syd",
@@ -986,18 +1226,6 @@
    "first_seen": "2026-12-08"
   },
   {
-   "id": "31827643",
-   "rubrik": "Kundtjänstmedarbetare",
-   "arbetsgivare": "Randstad AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Randstad söker kundtjänstmedarbetare för uppdrag hos flera kunder i Gävle och närliggande kommuner. Du hanterar inkommande kundärenden via telefon, mejl, chatt och ibland reception, och dokumenterar i ärendesystem. Heltid, 3–6 månader.",
-   "krav": "Några års erfarenhet av kundtjänst, handläggning eller kvalificerad administration. God vana av ärendesystem, CRM och Office. Flytande svenska och engelska. B-körkort.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31827643",
-   "first_seen": "2026-12-08"
-  },
-  {
    "id": "31827338",
    "rubrik": "Vitvarutekniker till Hoforshus AB",
    "arbetsgivare": "Isaksson Rekrytering & Bemanning AB",
@@ -1262,18 +1490,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "31816979",
-   "rubrik": "Industriarbetare till kund i Gävle/Sandviken",
-   "arbetsgivare": "Manpower Aktiebolag",
-   "ort": "Gävle/Sandviken",
-   "kategori": "Industri",
-   "beskrivning": "Manpower söker industriarbetare för uppdrag hos kunder inom tillverkande industri i Sandviken och Gävle. Arbetet kan omfatta produktion, maskinövervakning, CNC-bearbetning, truckkörning och materialhantering, ofta på skift. Konsultuppdrag via Manpower, start enligt överenskommelse. Genom en ansökan blir du aktuell för flera olika roller.",
-   "krav": "Flytande svenska i tal och skrift. B-körkort och tillgång till bil ses gärna. Erfarenhet från industri, CNC, svets eller truck- och traverskort är meriterande. Ingen formell utbildning krävs.",
-   "sista_dag": "2026-12-19",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31816979",
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "31816973",
    "rubrik": "Projektledare till Byggnadsautomation i Gävle",
    "arbetsgivare": "Academic Work Sweden AB",
@@ -1499,18 +1715,6 @@
    "krav": "Utbildad tandsköterska, obehindrad svenska i tal och skrift samt datorvana.",
    "sista_dag": "2027-05-31",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31804172",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "31803578",
-   "rubrik": "Fastighetstekniker / Fastighetsskötare till vår kund",
-   "arbetsgivare": "Nordic Bemanning & Rekrytering AB",
-   "ort": "Gävle",
-   "kategori": "Fastighet/vaktmästare",
-   "beskrivning": "Nordic Bemanning & Rekrytering söker en fastighetstekniker till en kund i Gävle. Du ansvarar för daglig drift och skötsel av kommersiella fastigheter och bostäder, med tillsyn, felsökning, enklare reparationer, felanmälningar och kontakt med hyresgäster. I rollen ingår också kontroll av brandlarm, sprinkler och ventilation samt samordning av entreprenörer. Anställning hos kunden, med målsättning tillsvidare efter prövotid. Löpande urval.",
-   "krav": "Minst 3 års erfarenhet av fastighetsdrift eller fastighetsskötsel, B-körkort för manuell växellåda, goda kunskaper i svenska i tal och skrift, grundläggande kunskaper inom fastighetsteknik, VVS, ventilation, el och brand- och säkerhetssystem samt god datorvana.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31803578",
    "first_seen": "2026-12-02"
   },
   {
@@ -1742,18 +1946,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "31793144",
-   "rubrik": "Tandsköterska till Torggatans Tandvård i Sandviken",
-   "arbetsgivare": "Praktikertjänst Aktiebolag",
-   "ort": "Sandviken",
-   "kategori": "Övrigt",
-   "beskrivning": "Torggatans Tandvård (Praktikertjänst) i centrala Sandviken söker en tandsköterska som tar emot patienter, assisterar vid undersökningar, lagningar och implantatprotetik samt sköter sterilen. Kliniken arbetar med digitala avtryck och tillverkar kronor med CEREC. Tillsvidare på heltid med provanställning, tillträde 1 februari 2027 eller enligt överenskommelse.",
-   "krav": "Utbildad tandsköterska. Erfarenhet av assistans vid implantatkirurgi är meriterande men inget krav.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31793144",
-   "first_seen": "2026-11-30"
-  },
-  {
    "id": "31792460",
    "rubrik": "Personlig assistent till man i centrala Gävle",
    "arbetsgivare": "Ockelbos Personligaste Assistans AB",
@@ -1814,18 +2006,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "31785447",
-   "rubrik": "Besiktningstekniker till Opus Bilprovning Gävle-Syd",
-   "arbetsgivare": "Opus Bilprovning AB (via Svensk Autorekrytering)",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Opus Bilprovning söker en besiktningstekniker till stationen Gävle-Syd. Du genomför fordonsbesiktningar, möter kunder och förklarar resultaten. Arbetsgivaren ger den utbildning som behövs för certifiering. Tillsvidare på heltid med varierande arbetstider. Löpande urval.",
-   "krav": "Erfarenhet eller kunskap om fordon (fordonsteknisk utbildning krävs inte), B-körkort (ej bara automat) och grundläggande datakunskaper. Certifikat för fordonsbesiktning (K1) samt A-, C-, CE- och D-körkort är meriterande.",
-   "sista_dag": "2026-12-18",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31785447",
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "31784080",
    "rubrik": "Mötesbokare till Gästrike Takmontage",
    "arbetsgivare": "Gästrike Takmontage AB",
@@ -1847,18 +2027,6 @@
    "krav": "Inga formella utbildningskrav. Erfarenhet av försäljning, kundservice eller mötesbokning är meriterande, liksom kunskap om solceller eller energilösningar.",
    "sista_dag": "2026-12-26",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31784064",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "31783829",
-   "rubrik": "IT-support till Cibes Lift Group",
-   "arbetsgivare": "Cibes Lift Group (via Experis)",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Cibes Lift Group i Gävle söker en IT-supporttekniker för ett uppdrag på sex månader eller längre via Experis. Du ger teknisk support till användare på plats, via telefon och på distans, hanterar program- och hårdvara, lösenord och användarkonton samt bidrar i IT-säkerhetsarbetet. Du ingår i ett team på tre personer. Permanent arbetstillstånd i Sverige krävs.",
-   "krav": "Avslutad IT-utbildning på gymnasienivå eller högre, kunskaper i Windows samt svenska och engelska i tal och skrift. Strukturerad, serviceinriktad och van att felsöka.",
-   "sista_dag": "2026-12-19",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31783829",
    "first_seen": "2026-11-27"
   },
   {
@@ -1898,18 +2066,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "31778177",
-   "rubrik": "Vikarierande ungdomscoach till Ung fritid",
-   "arbetsgivare": "Sandvikens kommun",
-   "ort": "Sandviken",
-   "kategori": "Övrigt",
-   "beskrivning": "Sandvikens kommun söker en vikarierande ungdomscoach till Ung Fritid, heltid från 1 februari till 12 december 2027. Du är en närvarande vuxen på mötesplatser för ungdomar 13–17 år, planerar och genomför aktiviteter, besöker skolor och samverkar med andra aktörer. Arbetet är schemalagt med regelbunden tjänstgöring kvällstid. Utdrag ur belastningsregistret krävs.",
-   "krav": "Pedagogisk eller social utbildning, tvåårig fritidsledarutbildning på folkhögskola eller annan utbildning eller erfarenhet som arbetsgivaren bedömer likvärdig. B-körkort för manuell växellåda samt goda kunskaper i svenska i tal och skrift. Tobaksfrihet ses gärna.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31778177",
-   "first_seen": "2026-11-25"
-  },
-  {
    "id": "31777456",
    "rubrik": "Serviceassistent i Gävle- Företagsstäd, Flyttstäd & Storstäd",
    "arbetsgivare": "HomeMaid AB (publ)",
@@ -1944,30 +2100,6 @@
    "sista_dag": "2026-12-25",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31777338",
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "31776783",
-   "rubrik": "Ordningsvakt till Gävle",
-   "arbetsgivare": "Addici Security AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Addici Security söker en ordningsvakt till en kund i Gävle. Anställningen är tillsvidare vid behov, med sex månaders provanställning. Du arbetar uniformerat dag, kväll eller natt i publik miljö, till exempel på sjukhus, domstol, i kollektivtrafik, köpcentrum eller på mässor. Bakgrundskontroll och tester ingår i rekryteringen. Urval sker löpande.",
-   "krav": "Giltig ordningsvaktsutbildning, gymnasieutbildning samt god svenska och engelska i tal och skrift. Du ska vara drogfri, ostraffad och ha ordnad privatekonomi. Väktarutbildning och B-körkort är meriterande.",
-   "sista_dag": "2026-12-18",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31776783",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "31773224",
-   "rubrik": "Undersköterska till Villa Vallonen",
-   "arbetsgivare": "Vardaga AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Vardaga söker tre undersköterskor till Villa Vallonen, ett demenscertifierat äldreboende på Söder i Gävle. Tjänsterna är deltidsanställningar på 75 procent, tillsvidare, med tillträde enligt överenskommelse. Du ger omvårdnad och arbetar personcentrerat tillsammans med sjuksköterska, arbetsterapeut och fysioterapeut, medverkar vid vårdplanering och skriver social dokumentation. Behovsbaserat önskeschema läggs för tio veckor i taget. Utdrag ur belastningsregistret ska uppvisas, och slumpmässiga drogtester kan förekomma. Urval sker löpande.",
-   "krav": "Goda kunskaper i svenska i tal och skrift. Utbildad undersköterska med några års erfarenhet inom äldreomsorgen ses gärna. God datorvana och erfarenhet av dokumentation meriterande.",
-   "sista_dag": "2026-12-18",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31773224",
-   "first_seen": "2026-11-24"
   },
   {
    "id": "31773024",
@@ -2102,18 +2234,6 @@
    "first_seen": "2026-11-23"
   },
   {
-   "id": "31080197",
-   "rubrik": "Hamn och Stuveriarbetare",
-   "arbetsgivare": "YILPORT Gävle AB",
-   "ort": "Gävle",
-   "kategori": "Lager/logistik",
-   "beskrivning": "YILPORT Gävle söker behovsanställda hamnarbetare till terminal- och fartygsverksamheten vid Fredriksskans. Arbetet omfattar lastning och lossning av containrar och gods, arbete vid fartygsoperationer samt enklare underhåll i terminalområdet. Ordinarie arbetstid är vardagar 07:00–16:00, men andra tider och övertid kan förekomma. Arbetet är fysiskt krävande. Vid framtida tillsvidareanställningar prioriteras lämpliga behovsanställda. Tjänsten är placerad inom ett skyddsobjekt och bakgrundskontroll genomförs. Ansökan med CV och personligt brev till nordic.hr@yilport.com, referens BLIXT2026.",
-   "krav": "Goda kunskaper i svenska i tal och skrift, god fysisk förmåga, B-körkort samt hög tillgänglighet även med kort varsel. Meriterande: maskinkompetens, erfarenhet från hamn, terminal, industri eller logistik, samt truckkort eller andra behörigheter.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31080197",
-   "first_seen": "2026-11-23"
-  },
-  {
    "id": "31760656",
    "rubrik": "Ekonomiassistent med fokus på redovisning till AB Gavlegårdarna!",
    "arbetsgivare": "Academic Work Sweden AB",
@@ -2126,30 +2246,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "31760113",
-   "rubrik": "Säljare till Gävle",
-   "arbetsgivare": "Verisure Sverige AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Verisure söker en säkerhetssäljare i Gävle, tillsvidare på heltid. Du säljer hemlarm genom uppsökande försäljning och personliga möten, från behovsanalys till avslut. Garantilön plus provision, mållön 32 000–40 000 kr i månaden, och tjänstebil ingår. Arbetstid vardagar 12:00–20:30 (fredagar 10:00–19:00). Intern utbildning och onboarding.",
-   "krav": "B-körkort, flytande svenska i tal och skrift, och inga anmärkningar i belastningsregistret. Tidigare säljerfarenhet meriterande. Social, målinriktad och självgående.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31760113",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "31760041",
-   "rubrik": "Kioskbiträde",
-   "arbetsgivare": "Flodhästen AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "SOS-kiosken Sibylla vid Brändströmsplan 2 i Gävle behöver 1–2 kioskbiträden omgående för arbete dagtid, kvällar och helger. Även skolungdomar som vill jobba extra är välkomna. Du står i kassan, tillreder mat, portionerar, diskar och städar. Ansökan via mejl till soskiosken2@hotmail.com eller genom personligt besök.",
-   "krav": "Serviceminded och behärskar svenska i tal och skrift. Kassavana meriterande.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31760041",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "31759154",
    "rubrik": "Kille i Gävle söker personlig assistent!",
    "arbetsgivare": "Kura Omsorg i Sverige AB",
@@ -2159,18 +2255,6 @@
    "krav": "Mycket goda kunskaper i svenska i tal och skrift. Minst 18 år. Kunden önskar kvinnliga assistenter. Personlig lämplighet väger tungt.",
    "sista_dag": "2027-05-19",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31759154",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "31756671",
-   "rubrik": "Svetsare till Alderholmens svets & service!",
-   "arbetsgivare": "Konsultia AB",
-   "ort": "Gävle",
-   "kategori": "Industri",
-   "beskrivning": "Konsultia söker en erfaren svetsare till uppdrag hos Alderholmens svets & service i Gävle (Nobelvägen 2). Du blir anställd av Konsultia och arbetar på plats med varierande svets- och tillverkningsarbeten, bland annat MIG/MAG- och/eller TIG-svetsning utifrån ritningar, måttkontroll, tillverkning och felsökning. Dagtid, men arbetstiderna kan variera. Löpande urval.",
-   "krav": "Erfarenhet av svetsning, goda kunskaper i ritningsläsning och erfarenhet av MIG/MAG och/eller TIG. B-körkort är ett krav. Noggrann, självgående och kvalitetsmedveten. Erfarenhet av flera svetsmetoder och material meriterande.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31756671",
    "first_seen": "2026-11-20"
   },
   {
@@ -2198,30 +2282,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "id": "31754249",
-   "rubrik": "Brevbärare Sandviken, Extrajobb",
-   "arbetsgivare": "PostNord Group AB",
-   "ort": "Sandviken",
-   "kategori": "Transport",
-   "beskrivning": "PostNord söker extrapersonal som brevbärare i Sandviken, ett flexibelt jobb på 0–39,9 procent som ofta erbjuds med kort varsel. Pass dagtid måndag–fredag med varierande tider, start omgående, utgångspunkt Mosaikvägen 6. Du sorterar och delar ut post med elcykel, högerstyrd bil eller elfordon. Passar dig som är student eller har en annan sysselsättning.",
-   "krav": "Gymnasieexamen, alternativt att du studerar sista året på gymnasiet. B-körkort och vana att köra, svenska i tal och skrift. God kondition, flexibel och självgående.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31754249",
-   "first_seen": "2026-11-20"
-  },
-  {
-   "id": "31754243",
-   "rubrik": "Brevbärare Sandviken, Tidsbegränsad anställning",
-   "arbetsgivare": "PostNord Group AB",
-   "ort": "Sandviken",
-   "kategori": "Transport",
-   "beskrivning": "PostNord söker brevbärare till en tidsbegränsad heltidstjänst i Sandviken, med start omgående till och med vecka 17 och möjlighet till förlängning. Arbetstid 8:30–16:30 måndag–fredag, utgångspunkt Mosaikvägen 6. Du sorterar och delar ut brev, paket, tidningar och reklam med elcykel, högerstyrd bil eller elfordon.",
-   "krav": "Gymnasieexamen, B-körkort och vana att köra, svenska i tal och skrift. God kondition och rörlighet, självgående, ordningsam och punktlig.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31754243",
-   "first_seen": "2026-11-20"
-  },
-  {
    "id": "31753870",
    "rubrik": "Extrajobb – inventera i välkänd butik i Gävle",
    "arbetsgivare": "Jobandtalent Sweden AB",
@@ -2234,54 +2294,6 @@
    "first_seen": "2026-11-19"
   },
   {
-   "id": "31751728",
-   "rubrik": "Massör/Massageterapeut sökes för lediga uppdrag",
-   "arbetsgivare": "KM Friskvård & Utbildning AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "KM Friskvård & Utbildning söker en professionell massageterapeut för lediga företagsuppdrag i Gävle. Du kan vara anställd eller ha eget företag. Ansökningar behandlas löpande. Skicka en kort presentation till malin@knutpunktens.se.",
-   "krav": "Certifierad massör eller massageterapeut. Anställd eller eget företag.",
-   "sista_dag": "2026-12-19",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31751728",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "31751313",
-   "rubrik": "Butikskonsulent i Gävle!",
-   "arbetsgivare": "Dryckeskonsult Sverige AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Dryckeskonsult söker en butikskonsulent i Gävle med omnejd. Du gör vanligt butiksarbete i dagligvaruhandeln med fokus på varuplock och dryckesplock, och kan även få inventering, varudemonstration eller lösviktsplock. Du besöker oftast flera butiker per dag. Timanställning på cirka 15–20 timmar i veckan, dagtid vardagar, start enligt överenskommelse. Kollektivavtal med Handels.",
-   "krav": "Butikserfarenhet, B-körkort och tillgång till egen bil är skallkrav. Självständig, social och framåt.",
-   "sista_dag": "2026-12-19",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31751313",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "31751028",
-   "rubrik": "Projektmedarbetare till Sustaid Mellansverige hos Coompanion Gävleborg",
-   "arbetsgivare": "Coompanion Kooperativ Utveckling Gävleborg ek. för.",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Coompanion Gävleborg söker en projektmedarbetare till Sustaid Mellansverige, ett tidsbegränsat deltidsuppdrag på 12 månader upp till två år. Du ingår i projektteamet i Gävle och arbetar nära kollegorna i Värmland. Du planerar och leder dialogmöten med föreningar, företag, kommuner och akademi i länet, bygger kontakter, följer utvalda aktörer med workshops och studiebesök, dokumenterar resultat och bidrar till rapportering. Resor i länet och ibland till Värmland ingår. Ansökan via mejl till gavleborg@coompanion.se.",
-   "krav": "Erfarenhet av krisberedskap, totalförsvar, klimatanpassning eller innovations- och företagsfrämjande. Kunskap om civilsamhället, kooperativa eller sociala företag i Gävleborg och ett eget nätverk i länet. Erfarenhet av att driva eller arbeta i projekt, gärna med offentlig finansiering, och vana att samordna möten eller workshops. Körkort och god förmåga att uttrycka dig på svenska i tal och skrift. Engelska meriterande.",
-   "sista_dag": "2026-12-19",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31751028",
-   "first_seen": "2026-11-19"
-  },
-  {
-   "id": "31749418",
-   "rubrik": "Kundansvarig Säljare",
-   "arbetsgivare": "Konsultia AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Konsultia, som arbetar med bemanning och rekrytering inom industri, teknik och logistik, söker en kundansvarig säljare för att bygga upp verksamheten i Gävleområdet och norra Uppland. Heltid, tillsvidare med sex månaders provanställning. Du söker upp nya kunder, driver försäljningen från första kontakt till avtal och samarbetar med konsultchefer och rekryterare. Intervjuer sker löpande.",
-   "krav": "Erfarenhet från bemanningsbranschen och arbete med försäljning, affärsutveckling eller kundrelationer. Affärsdriven, initiativrik och bra på att skapa kontakter. B-körkort är ett krav.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31749418",
-   "first_seen": "2026-11-19"
-  },
-  {
    "id": "31747560",
    "rubrik": "Personliga assistenter i Sandviken",
    "arbetsgivare": "Ockelbos Personligaste Assistans AB",
@@ -2291,30 +2303,6 @@
    "krav": "Lyhörd, ödmjuk, ansvarsfull, punktlig och trygg, med god förmåga att kommunicera på svenska. Flexibel och van att anpassa dig efter kundens dagsform. Erfarenhet av vård, omsorg eller personlig assistans meriterande men inget krav. Giltig ID-handling och personbevis krävs vid anställning.",
    "sista_dag": "2027-05-17",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31747560",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "31745195",
-   "rubrik": "Bartender till The Grand Social, Gävle",
-   "arbetsgivare": "SummerSea Consulting AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "The Grand Social öppnar på Drottninggatan 23 i Gävle och söker bartenders som vill vara med från start. Stället blandar bar, mat, spel och sena kvällar, med dryck inspirerad av Medelhavet och Spanien. Du blandar drinkar, serverar öl, vin och alkoholfria alternativ, håller baren i ordning och samarbetar med servis och kök även när huset är fullt. Vinstdelning utöver lön. Ansökan via mejl till jobb@grandsocial.se, märkt Bartender, och skriv om du vill jobba heltid eller deltid.",
-   "krav": "Erfarenhet från bar, restaurang, klubb, hotell eller liknande miljö. Gillar tempo, människor och sena kvällar, kan blanda drinkar och håller ordning även när det är fullt. Erfarenhet av cocktails och högt tempo meriterande.",
-   "sista_dag": "2026-12-18",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31745195",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "id": "31745188",
-   "rubrik": "Kock till The Grand Social, Gävle",
-   "arbetsgivare": "SummerSea Consulting AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "The Grand Social öppnar på Drottninggatan 23 i Gävle och söker en kock till köket, som serverar tapas och delningsrätter med spansk kärna – både varm mat från plancha och fritös och kalla brickor med chark, ost och skinka. Kvällsdrift med högt tempo. Vinstdelning utöver lön. Skriv i ansökan om du vill jobba heltid eller deltid. Ansökan via mejl till jobb@grandsocial.se.",
-   "krav": "Kock med gedigen erfarenhet från restaurang, bistro eller liknande tempo. Trivs i kvällsdrift och högt flöde, är snabb, noggrann och en lagspelare. Känsla för tapas och medelhavsmat meriterande.",
-   "sista_dag": "2026-12-18",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31745188",
    "first_seen": "2026-11-18"
   },
   {
@@ -2339,18 +2327,6 @@
    "krav": "Undersköterskeutbildning om minst 1 350 poäng. Yrkesbevis från Socialstyrelsen eller intyg om tillsvidareanställning som undersköterska. God svenska i tal och skrift, god datorvana. Körkort B beroende på tjänst. Erfarenhet från äldreomsorg och delegering meriterande. Utdrag ur belastningsregistret krävs.",
    "sista_dag": "2027-05-15",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31736942",
-   "first_seen": "2026-11-16"
-  },
-  {
-   "id": "31733581",
-   "rubrik": "Fastighetstekniker / Fastighetsskötare till vår kund",
-   "arbetsgivare": "Nordic Bemanning & Rekrytering AB",
-   "ort": "Gävle",
-   "kategori": "Fastighet/vaktmästare",
-   "beskrivning": "Rekrytering till kund i Gävle, heltid, med målsättning om tillsvidareanställning efter prövotid. Daglig tillsyn och skötsel av kommersiella fastigheter och bostadsfastigheter: felavhjälpning, rondering, felanmälningar, kontakt med hyresgäster och entreprenörer samt uppföljning av brandlarm, sprinkler och ventilation.",
-   "krav": "Minst 3 års erfarenhet av fastighetsdrift eller fastighetsskötsel. B-körkort för manuell växellåda. God svenska i tal och skrift. Grundläggande kunskaper inom fastighetsteknik, VVS, ventilation, el (felsökning och enklare arbeten) samt brand- och säkerhetssystem. God datorvana och erfarenhet av digitala tidrapporteringssystem. Erfarenhet av kommersiella fastigheter, styr- och reglerteknik, SBA, energiuppföljning, liftkort, heta arbeten och fallskydd meriterande.",
-   "sista_dag": "2026-12-20",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31733581",
    "first_seen": "2026-11-16"
   },
   {
@@ -2508,18 +2484,6 @@
    "sista_dag": "2026-12-25",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31685788",
    "first_seen": "2026-11-04"
-  },
-  {
-   "id": "31664474",
-   "rubrik": "C-chaufför för nattjobb (ons–fre) till april",
-   "arbetsgivare": "Lastbilsstation Gävle (Skellefteå Lastbilsstation AB)",
-   "ort": "Gävle",
-   "kategori": "Transport",
-   "beskrivning": "Timvikariat till april med möjlighet till förlängning. Nattkörning onsdag–fredag från terminalen i Gävle med distribution i Söderhamn med omnejd, plus sortering, scanning, lastning och lossning av gods. Tjänsten kan tillsättas före sista dag.",
-   "krav": "C-behörighet, YKB, ADR och god svenska. CE, truckkort och erfarenhet av styckegods är meriterande.",
-   "sista_dag": "2026-12-18",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31664474",
-   "first_seen": "2026-10-30"
   },
   {
    "id": "31631877",
