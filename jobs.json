@@ -1,6 +1,114 @@
 {
- "senast_uppdaterad": "2026-12-21",
+ "senast_uppdaterad": "2026-12-22",
  "jobb": [
+  {
+   "id": "31893365",
+   "rubrik": "Kabeldragare inom svagström – datacenter i Gävle",
+   "arbetsgivare": "Scr Consulting AB",
+   "ort": "Gävle",
+   "kategori": "Bygg/snickeri",
+   "beskrivning": "Kabeldragning och förberedande installationsarbete för kameraövervakning, passersystem och andra säkerhetssystem i ett säkerhetsklassat datacenter. Fysiskt arbete, till stor del på höjd från lift. Heltid, tidsbegränsat 6–12 månader.",
+   "krav": "Erfarenhet av kabeldragning eller liknande installationsarbete, utbildning i säker manuell hantering/lyftteknik, giltiga intyg före start och B-körkort. Erfarenhet av datacenter och svagström nämns också.",
+   "sista_dag": "2027-01-08",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31893365",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "31890857",
+   "rubrik": "Elevassistent, Hedängskolan 6–9",
+   "arbetsgivare": "Sandvikens kommun",
+   "ort": "Sandviken",
+   "kategori": "Övrigt",
+   "beskrivning": "Elevassistent på Hedängskolan (åk 6–9), stöd åt elever som behöver extra hjälp. Heltid, tillsvidare.",
+   "krav": "Gymnasieexamen. Erfarenhet av eller pedagogisk utbildning för arbete med elever i behov av särskilt stöd.",
+   "sista_dag": "2027-01-17",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31890857",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "31890547",
+   "rubrik": "Fastighetsförvaltare",
+   "arbetsgivare": "Sandvikens kommun",
+   "ort": "Sandviken",
+   "kategori": "Fastighet/vaktmästare",
+   "beskrivning": "Tekniska kontoret söker en förvaltare med helhetsansvar för kommunens fastigheter: god teknisk status och planering och uppföljning av underhåll. Heltid, tillsvidare.",
+   "krav": "Högskole- eller YH-utbildning inom byggteknik, alternativt flera års byggteknisk arbetslivserfarenhet som bedöms likvärdig. God datorvana och B-körkort.",
+   "sista_dag": "2027-01-10",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31890547",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "31889991",
+   "rubrik": "Mekaniker till Ramirent i Gävle",
+   "arbetsgivare": "StudentConsulting Sweden AB (publ)",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Felsökning, service och reparation av hyrmaskiner och utrustning hos Ramirent, med mekaniska, hydrauliska och elektriska system. Heltid, 6 månader eller längre.",
+   "krav": "Gedigen erfarenhet av mekaniskt arbete och B-körkort. Praktisk erfarenhet och teknisk förståelse värderas.",
+   "sista_dag": "2027-01-17",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31889991",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "31889451",
+   "rubrik": "Vikariat receptionist, Capio Hälsocentral Bomhus",
+   "arbetsgivare": "Capio Sverige AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Receptionist på Capio Hälsocentral Bomhus, med patientkontakt och service i ett team på 33 personer. Heltidsvikariat till hösten 2027, kanske med förlängning.",
+   "krav": "Minst gymnasial utbildning.",
+   "sista_dag": "2027-01-22",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31889451",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "31888744",
+   "rubrik": "Utesäljare (Aquarent)",
+   "arbetsgivare": "Randstad AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Fältsäljare för Aquarent: säljer vattenreningsprodukter till VVS-firmor, samarbetspartner och grossister och bygger långsiktiga kundrelationer. Heltid, tillsvidare.",
+   "krav": "Gymnasieutbildning. Driven och självgående.",
+   "sista_dag": "2027-01-17",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31888744",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "31887794",
+   "rubrik": "Säljande försäkringsrådgivare på deltid (Gjensidige)",
+   "arbetsgivare": "Jurek Recruitment & Consulting AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Telefonförsäljning av försäkringar för Gjensidige i ett nytt team i Gävle, kvällstid. Deltid, tillsvidare. Introduktionsutbildning och IDD-certifiering ingår.",
+   "krav": "Intresse för försäljning och kundkontakt. Ingen särskild utbildning krävs.",
+   "sista_dag": "2027-01-29",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31887794",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "31885612",
+   "rubrik": "Butikssäljare till OKQ8 Gävle Skogmursvägen",
+   "arbetsgivare": "OK-Q8 AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Säljare på OKQ8-stationen på Skogmursvägen: kundservice, kassa och försäljning i högt tempo. Behovsanställning.",
+   "krav": "B-körkort är det enda formella kravet. Personliga egenskaper går före erfarenhet och utbildning.",
+   "sista_dag": "2027-01-03",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31885612",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "31885603",
+   "rubrik": "Verkstadstekniker",
+   "arbetsgivare": "Randstad AB",
+   "ort": "Sandviken",
+   "kategori": "Industri",
+   "beskrivning": "Konsultuppdrag på ett år hos Randstads kund i Sandviken, i en liten grupp inom mätteknik och finmekanik. Du tar fram specialkomponenter och tekniska lösningar. Heltid.",
+   "krav": "Verkstadsteknisk utbildning, grönt kort inom skärande bearbetning och svetsutbildning. Gärna några års relevant erfarenhet.",
+   "sista_dag": "2027-01-05",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31885603",
+   "first_seen": "2026-12-22"
+  },
   {
    "id": "31884836",
    "rubrik": "Merchandiser till detaljhandeln i Gävle",
@@ -1034,18 +1142,6 @@
    "first_seen": "2026-12-10"
   },
   {
-   "id": "31834931",
-   "rubrik": "Redo för nästa steg i karriären? Vi söker utesäljare garantilön+provision!",
-   "arbetsgivare": "AquaClean Tech Sverige AB",
-   "ort": "Sandviken",
-   "kategori": "Övrigt",
-   "beskrivning": "AquaClean söker utesäljare för direktförsäljning på förbokade kundbesök. Du utgår från hemmet och väljer själv arbetsområde. Grundlön 27 450 kr plus provision, tillsvidare på heltid. Samma kampanj har tidigare annonserats för andra orter.",
-   "krav": "B-körkort, tillgång till bil i arbetet och flytande svenska i tal och skrift.",
-   "sista_dag": "2026-12-21",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31834931",
-   "first_seen": "2026-12-10"
-  },
-  {
    "id": "31834499",
    "rubrik": "Besiktningstekniker till Besiktas station i Ockelbo",
    "arbetsgivare": "Besikta Bilprovning i Sverige AB",
@@ -1346,18 +1442,6 @@
    "first_seen": "2026-12-07"
   },
   {
-   "id": "31820731",
-   "rubrik": "Bygg din säljkarriär där din prestation påverkar din lön",
-   "arbetsgivare": "Sector Alarm AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Sector Alarm söker säljare till Gävle. Du bokar och genomför säljmöten och presenterar larmlösningar för privatpersoner. Tillsvidare på heltid, måndag–fredag klockan 12–21. Kostnadsfri säljutbildning.",
-   "krav": "Minst 18 år, flytande svenska i tal och skrift samt prickfri i belastningsregistret. Tidigare säljerfarenhet är meriterande men inget krav. Tjänsten kan inte kombineras med studier eller annat arbete.",
-   "sista_dag": "2026-12-21",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31820731",
-   "first_seen": "2026-12-07"
-  },
-  {
    "id": "31820632",
    "rubrik": "Extrajobb på lager - Gävle",
    "arbetsgivare": "STB Stockholm AB",
@@ -1415,18 +1499,6 @@
    "krav": "Utbildning från el- och energiprogrammet, yrkesbevis som elektriker och goda kunskaper inom elarbete. God datorvana och B-körkort. Utbildning på Helvar eller KNX är meriterande.",
    "sista_dag": "2027-01-17",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31820008",
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "31819984",
-   "rubrik": "Redo för nästa steg i karriären? Vi söker utesäljare garantilön+provision!",
-   "arbetsgivare": "AquaClean Tech Sverige AB",
-   "ort": "Sandviken",
-   "kategori": "Övrigt",
-   "beskrivning": "AquaClean söker utesäljare för direktförsäljning i hemmet, med utgångspunkt från din egen ort. Besöken är förbokade. Tillsvidare på heltid med grundlön och provision.",
-   "krav": "B-körkort, tillgång till bil i arbetet och flytande svenska i tal och skrift. Ingen formell utbildning krävs.",
-   "sista_dag": "2026-12-21",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31819984",
    "first_seen": "2026-12-07"
   },
   {
@@ -2207,18 +2279,6 @@
    "krav": "Noggrann och strukturerad, trivs med fysiskt arbete i högt tempo. Talar svenska eller engelska. Erfarenhet av lagerarbete meriterande.",
    "sista_dag": "2026-12-22",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31764250",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "31762727",
-   "rubrik": "Delivery Driver Gävle",
-   "arbetsgivare": "Mec Transport AB",
-   "ort": "Valbo",
-   "kategori": "Transport",
-   "beskrivning": "Mec Transport i Valbo söker budbilschaufförer för paketleveranser åt bland annat Instabox, Budbee och Airmee. Körschemat är cirka 15:30–23:00, minst fem dagar i veckan varav en helgdag. Behovsanställning.",
-   "krav": "Giltigt svenskt B-körkort för manuell växellåda, flytande engelska (svenska meriterande) och minst ett års dokumenterad erfarenhet av körning och utkörning. Ansvarstagande, punktlig och serviceinriktad.",
-   "sista_dag": "2026-12-21",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31762727",
    "first_seen": "2026-11-23"
   },
   {
