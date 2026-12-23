@@ -1,6 +1,90 @@
 {
- "senast_uppdaterad": "2026-12-22",
+ "senast_uppdaterad": "2026-12-23",
  "jobb": [
+  {
+   "id": "31896103",
+   "rubrik": "Data Center Technician (öppen ansökan)",
+   "arbetsgivare": "TEMP-TEAM Sverige AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Installation, kabeldragning, märkning och felsökning av serverrack och hårdvara på ett stort techbolags datacenter i Gävle. Heltid via bemanning, 6 mån med goda chanser till förlängning; intresseannons.",
+   "krav": "Gymnasieexamen, grundläggande kunskap om datorhårdvara och minst 1 års erfarenhet av IT-utrustning. Svenskt pass eller permanent uppehållstillstånd.",
+   "sista_dag": "2027-01-29",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31896103",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "31896076",
+   "rubrik": "Logistic Support till datacenter (öppen ansökan)",
+   "arbetsgivare": "TEMP-TEAM Sverige AB",
+   "ort": "Gävle",
+   "kategori": "Lager/logistik",
+   "beskrivning": "Lager- och logistikstöd på ett stort techbolags datacenter i Gävle: inleveranser, utleveranser, inventering och registrering. Heltid via bemanning; intresseannons för kommande uppdrag.",
+   "krav": "Gymnasieexamen och minst 6 månaders erfarenhet av lager, handel eller liknande, grundläggande Office, god fysik. Svenskt pass eller permanent uppehållstillstånd.",
+   "sista_dag": "2027-01-15",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31896076",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "31895142",
+   "rubrik": "Underhållstekniker till modern tillverkningsindustri",
+   "arbetsgivare": "OnePartnerGroup Södra Norrland AB (för Ockelbo Lego-Mek AB)",
+   "ort": "Ockelbo",
+   "kategori": "Industri",
+   "beskrivning": "Service, felsökning och underhåll av CNC-maskiner, industrirobotar och produktionsutrustning hos legotillverkare med ca 40 anställda. Heltid, tillsvidare.",
+   "krav": "Erfarenhet av mekanik, goda kunskaper i hydraulik och pneumatik, praktiskt handlag. Meriterande: CNC, industriell el, robotar.",
+   "sista_dag": "2027-01-26",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31895142",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "31895123",
+   "rubrik": "Diskare",
+   "arbetsgivare": "Compass Group AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Dagliga rutiner i diskrum, sortering av porslin och utrustning samt egenkontroller i storkök. Deltid, tillsvidare.",
+   "krav": "Över 18 år, serviceinriktad.",
+   "sista_dag": "2027-01-06",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31895123",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "31895117",
+   "rubrik": "Bilskadereparatör",
+   "arbetsgivare": "Din Bil Sverige AB",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Reparation av skadade bilar på Din Bils skadeverkstad i Gävle. Heltid, tillsvidare.",
+   "krav": "Fordonsteknisk utbildning eller motsvarande, erfarenhet av bilskadereparationer, körkort.",
+   "sista_dag": "2027-01-17",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31895117",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "31895083",
+   "rubrik": "Personbilstekniker",
+   "arbetsgivare": "Din Bil Sverige AB",
+   "ort": "Sandviken",
+   "kategori": "Övrigt",
+   "beskrivning": "Service och reparation av personbilar och transportbilar (VW-koncernens märken) på verkstad i Sandviken. Heltid, tillsvidare.",
+   "krav": "Godkänd fordonsteknisk utbildning och relevant erfarenhet, god datorvana, B-körkort.",
+   "sista_dag": "2027-01-17",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31895083",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "31894914",
+   "rubrik": "Elevassistent till Ulvsäterskolan",
+   "arbetsgivare": "Gävle kommun",
+   "ort": "Gävle",
+   "kategori": "Övrigt",
+   "beskrivning": "Stöd till en enskild elev i undervisning och vardag på skola i Sätra. Heltid, visstid 6 månader eller längre.",
+   "krav": "Engagemang och lyhördhet; inga formella utbildningskrav angivna i annonsen.",
+   "sista_dag": "2027-01-06",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31894914",
+   "first_seen": "2026-12-23"
+  },
   {
    "id": "31893365",
    "rubrik": "Kabeldragare inom svagström – datacenter i Gävle",
@@ -1346,18 +1430,6 @@
    "first_seen": "2026-12-08"
   },
   {
-   "id": "31825978",
-   "rubrik": "myNanny barnvakt Gävle, nanny/barnpassning 1 gånger/vecka",
-   "arbetsgivare": "YCLA AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "myNanny söker en barnvakt i Gävle till en familj med ett barn på 3 år. Hjälpen önskas en eftermiddag i veckan, passen startar 15:30 och varar cirka 3 timmar. Behovsanställning som extrajobb.",
-   "krav": "Ansvarsfull och lekfull med engagemang för barn. Erfarenhet av att ha passat barn 0–6 år självständigt. Flexibel på vardagar och helger.",
-   "sista_dag": "2026-12-22",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31825978",
-   "first_seen": "2026-12-08"
-  },
-  {
    "id": "31824870",
    "rubrik": "Pizza Corner söker pizzabagare/pizzabud!",
    "arbetsgivare": "Hofors Kök & Bar AB",
@@ -2267,18 +2339,6 @@
    "krav": "B-körkort, flytande svenska i tal och skrift, kan arbeta angivna tider och är fri från anmärkningar i belastningsregistret. Säljerfarenhet meriterande men inget krav.",
    "sista_dag": "2027-01-22",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31764431",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "31764250",
-   "rubrik": "Jobba på lager i Gävle",
-   "arbetsgivare": "Astani Wear AB",
-   "ort": "Gävle",
-   "kategori": "Lager/logistik",
-   "beskrivning": "Agil Rekrytering söker lagerpersonal för extrajobb och behovsanställning hos en kund i Gävle, med start omgående eller enligt överenskommelse. Arbetet består av plock och pack, hantering av inkommande leveranser och att hålla ordning i lagret, i ett fysiskt arbete med högt tempo.",
-   "krav": "Noggrann och strukturerad, trivs med fysiskt arbete i högt tempo. Talar svenska eller engelska. Erfarenhet av lagerarbete meriterande.",
-   "sista_dag": "2026-12-22",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31764250",
    "first_seen": "2026-11-23"
   },
   {
