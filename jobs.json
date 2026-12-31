@@ -1,6 +1,18 @@
 {
- "senast_uppdaterad": "2026-12-30",
+ "senast_uppdaterad": "2026-12-31",
  "jobb": [
+  {
+   "id": "31912610",
+   "rubrik": "C/CE-chaufför",
+   "arbetsgivare": "Randstad AB",
+   "ort": "Sandviken",
+   "kategori": "Transport",
+   "beskrivning": "Ambulerande konsultuppdrag hos Randstads kunder med körning av maskiner, truckar och hjullastare samt transport och hantering av material. Heltid, skiftarbete, 3–6 månader. Urvalet sker löpande och tjänsten kan tillsättas innan sista ansökningsdag.",
+   "krav": "C- eller CE-körkort, truckkort (A1–A4, B1–B3), hjullastarkort, YKB och ADR. Erfarenhet av hjullastare och körning.",
+   "sista_dag": "2027-01-31",
+   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31912610",
+   "first_seen": "2026-12-31"
+  },
   {
    "id": "31911795",
    "rubrik": "Timanställning och vikariat som förvarshandledare till Gävle",
@@ -1166,18 +1178,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "31847893",
-   "rubrik": "Student Assistant (elevassistent)",
-   "arbetsgivare": "Internationella Engelska Skolan i Sverige AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Internationella Engelska Skolan i Gävle söker en elevassistent. Du stöttar elever i skolarbetet och i det sociala samspelet och samarbetar med lärare och vårdnadshavare. Deltid.",
-   "krav": "Personlig lämplighet väger tungt. Meriterande: erfarenhet av barn och ungdomar i behov av särskilt stöd, och arabiska. Utdrag ur belastningsregistret krävs.",
-   "sista_dag": "2026-12-30",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31847893",
-   "first_seen": "2026-12-14"
-  },
-  {
    "id": "31845575",
    "rubrik": "Svetsare",
    "arbetsgivare": "Clockwork Bemanning & Rekrytering AB",
@@ -1838,18 +1838,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "31814040",
-   "rubrik": "Serviceingenjör / Servicetekniker Drivsystemsverkstad",
-   "arbetsgivare": "ABB AB",
-   "ort": "Storvik",
-   "kategori": "Industri",
-   "beskrivning": "ABB söker en serviceingenjör eller servicetekniker till drivsystemsverkstaden i Storvik. Du arbetar med service, felsökning, reparation och underhåll av drivsystem, frekvensomriktare och strömriktare, främst i verkstaden men även hos kund. Tillsvidare på heltid, löpande urval.",
-   "krav": "Treårig gymnasieutbildning inom el samt erfarenhet som servicetekniker, industrielektriker, elektriker, underhållstekniker eller liknande teknisk roll med elinriktning. Svenska och engelska i tal och skrift. B-körkort meriterande.",
-   "sista_dag": "2026-12-30",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31814040",
-   "first_seen": "2026-12-04"
-  },
-  {
    "id": "31813941",
    "rubrik": "Meningsfullt extrajobb som assistent Sandviken",
    "arbetsgivare": "Aberia Personlig Assistans AB",
@@ -2171,18 +2159,6 @@
    "krav": "Positiv, trygg och självständig, med goda kunskaper i svenska i tal och skrift. Relevant utbildning inom vård och omsorg eller likvärdig erfarenhet är meriterande. Körkort och körvana är meriterande och ett krav för hemtjänst, boendestöd och personligt stöd.",
    "sista_dag": "2027-03-31",
    "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31797226",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "31796905",
-   "rubrik": "Maskin och Fordonssäljare",
-   "arbetsgivare": "Såma Gävleborg AB",
-   "ort": "Gävle",
-   "kategori": "Övrigt",
-   "beskrivning": "Såma Gävleborg söker en säljare till verksamheten i Gävle. Du säljer bilar och fyrhjulingar samt handhållna och åkbara skogs- och trädgårdsmaskiner, sköter kundkontakt och uppföljning samt arbetar med sociala medier och annonsering. Tillsvidare på heltid.",
-   "krav": "Flytande svenska i tal och skrift samt B-körkort. Goda kunskaper i engelska är meriterande, liksom A- och BE-körkort.",
-   "sista_dag": "2026-12-30",
-   "lank": "https://arbetsformedlingen.se/platsbanken/annonser/31796905",
    "first_seen": "2026-12-01"
   },
   {
